@@ -1,111 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gi. Code — Formation Bureautique & Programmation</title>
-  <meta name="description" content="Gi. Code Formation- Bureautique et Développement Web.">
-<style>
-    body {
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f5f7ff;
+  <title>Mansour Gueye — Bureautique & Développement Web</title>
+  <meta name="description" content="Portfolio de Mansour Gueye. Formations GOMYCODE en Bureautique et Développement Web. CV et projets en ligne.">
+  <style>
+    :root {
+      --blue: #0d5a9a;
+      --green: #0d806f;
+      --bg: #f5fbff;
+      --text: #222;
     }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:"Segoe UI", sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height:1.6; }
+    header { text-align:center; padding:40px 20px; }
+    header img { width:120px; height:auto; border-radius:50%; box-shadow:0 0 10px rgba(0,0,0,0.1); }
+    header h1 { color: var(--blue); margin-top:10px; font-size:2rem; }
+    header h2 { color: var(--green); margin-top:5px; font-size:1.2rem; }
+    section { max-width:800px; background:#fff; margin:20px auto; padding:30px; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.1); }
+    section h3 { color:var(--blue); margin-bottom:10px; border-bottom:2px solid var(--blue); display:inline-block; }
+    ul { margin-left:20px; margin-top:10px; }
+    a { color: var(--blue); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .btn { display:inline-block; padding:10px 20px; margin-top:15px; background:var(--blue); color:#fff; border-radius:30px; text-decoration:none; transition:0.3s; }
+    .btn:hover { background:var(--green); }
+    footer { text-align:center; margin:20px 0; font-size:0.9rem; color:#555; }
+    @media (max-width:600px) { section { padding:20px; } header h1 { font-size:1.5rem; } }
+
 
     .formation-section {
-      display: flex;
-      justify-content: center;
-      padding: 40px 20px;
-      background: linear-gradient(135deg, #eef2ff, #ffffff);
-    }
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #eef2ff, #ffffff);
+}
 
-    .formation-box {
-      background: white;
-      padding: 30px;
-      border-radius: 15px;
-      text-align: center;
-      max-width: 500px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-      position: relative;
-    }
+.formation-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
 
-    .logo {
-      width: 100px;
-      height: auto;
-      margin-bottom: 15px;
-      border-radius: 8px;
-    }
+.formation-box h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
 
-    .company-name {
-      font-size: 20px;
-      font-weight: bold;
-      color: #1e3a8a;
-      margin-bottom: 20px;
-    }
+.desc {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
 
-    .formation-box h2 {
-      color: #1e3a8a;
-      margin-bottom: 15px;
-    }
+.alert {
+  color: red;
+  font-weight: bold;
+  margin: 15px 0;
+}
 
-    .desc {
-      font-size: 16px;
-      margin-bottom: 15px;
-    }
+.btn-inscription {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
 
-    .price {
-      color: #1e3a8a;
-      font-weight: bold;
-      font-size: 18px;
-      margin: 15px 0;
-    }
-
-    .alert {
-      color: red;
-      font-weight: bold;
-      margin: 15px 0;
-    }
-
-    .btn-inscription {
-      display: inline-block;
-      padding: 10px 20px;
-      background: #2563eb;
-      color: white;
-      border-radius: 8px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    .btn-inscription:hover {
-      background: #1e40af;
-    }
-</style>
+.btn-inscription:hover {
+  background: #1e40af;
+}
+  </style>
 </head>
 <body>
-    <section class="formation-section">
-        <div class="formation-box">
-            <!-- Logo de l'entreprise -->
-            <img src="MANSOUR PHTO SHOP PRO.jpg" alt="Logo Gi. Code"" class="logo">
-            
-            <!-- Nom de l'entreprise -->
-            <div class="company-name">Gi. Code</div>
 
-            <h2>💻 Formation en Bureautique & Programmation</h2>
-            
-            <p class="desc">
-              Développez vos compétences numériques avec une formation pratique et professionnelle.
-            </p>
+  <header>
+    <img src="MANSOUR PHTO SHOP PRO.jpg" alt="Logo Gi.Code">
+    <h1>Mansour Gueye</h1>
+    <h2>Bureautique & Développement Web</h2>
+  </header>
 
-            <p><strong>📅 Session :</strong> 14 Décembre 2026 au 04 Avril 2027</p>
-            <p><strong>🚀 Démarrage :</strong> 14 Décembre 2026</p>
+  <section>
+    <h3>🎓 Formations certifiantes</h3>
+    <ul>
+      <li><strong>Bureautique Professionnelle</strong> — GOMYCODE (Certifié le 02 mars 2025)</li>
+      <li><strong>Développement Web</strong> — GOMYCODE (Certifié le 27 mai 2025)</li>
+    </ul>
+  </section>
 
-            <p class="price">💰 Participation : 10 000 FCFA pour toute la formation</p>
+  <section>
+    <h3>💡 Compétences principales</h3>
+    <ul>
+      <li>Maîtrise avancée de Word, Excel, PowerPoint</li>
+      <li>Automatisation de tâches administratives (Python, macros, formulaires)</li>
+      <li>Conception de sites web HTML, CSS, JavaScript</li>
+      <li>Création de formulaires dynamiques reliés à Google Sheets</li>
+      <li>Développement d’applications locales avec Flask & Node.js</li>
+      <li>Utilisation de GitHub, npm, PyInstaller, XAMPP</li>
+    </ul>
+  </section>
 
-            <p class="alert">⚠️ Places limitées – Inscrivez-vous dès maintenant !</p>
-            
-            <a href="https://gi-code-formation-formulaire-d.onrender.com/" class="btn-inscription">S'inscrire</a>
+  <section>
+    <h3>🌍 Portfolio & projets</h3>
+    <p>Découvrez mes projets en détail :</p>
+    <a class="btn" href="https://portfolio-mansour.onrender.com/" target="_blank">Voir mon portfolio</a>
+    <br>
+    <a class="btn" href="CV Mansour GUEYE_2025.pdf" target="_blank">Télécharger mon CV</a>
+  </section>
 
-    </section>
+  <section>
+    <h3>📞 Contact</h3>
+    <p>Email : <a href="mailto:gmansour1977@gmail.com">gmansour1977@gmail.com</a></p>
+    <p>Téléphone : +221 776813749</p>
+  </section>
+
+
+  <section class="formation-section">
+  <div class="formation-box">
+    <h2>💻 Formation en Bureautique & Programmation</h2>
+    
+    <p class="desc">
+      Développez vos compétences numériques avec une formation pratique et professionnelle.
+    </p>
+
+    <p><strong>📅 Session :</strong> 14 Décembre 2026 au 04 Avril 2027</p>
+    <p><strong>>🚀 Démarrage :</strong> 14 Décembre 2026<</p>
+
+    <p class="alert">⚠️ Places limitées – Inscrivez-vous dès maintenant !</p>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwbXkYtcPi3ksE_42bTMbwwgrPDNyosavmO-8X2Ck81EKaDQ/viewform" class="btn-inscription">S'inscrire</a>
+  </div>
+</section>
+
+  <footer>
+    © 2026 — Gi.Code | Créé par Mansour Gueye
+  </footer>
+
 </body>
 </html>
